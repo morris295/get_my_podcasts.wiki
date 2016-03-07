@@ -1,0 +1,3 @@
+Get My Podcasts!
+
+I stopped using iTunes when I got my Google Nexus 6.  I started using a podcast aggregator on my phone at that point to get and update all of my favorites.  The only catch was that I wanted a way to listen without having to use my phone.  I did a bit of searching for an app that would allow me to listen in my browser, then decided to just build my own for fun.  So here it is.  There will be more details on features, etc. as they are built and incorporated, but for now that's how we got here.
